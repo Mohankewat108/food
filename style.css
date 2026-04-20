@@ -1,0 +1,57 @@
+body {
+    font-family: Arial;
+    background: #625d5d;
+    text-align: center;
+    align-items: center;
+    margin: auto;
+}
+table {
+    border-collapse: collapse;
+
+}
+
+th, td {
+    border: 2px, solid black;
+    padding: 10px;
+}
+
+td img{
+    width: 100px;
+}
+td {
+    background-color: rgba(220, 219, 219, 0.5);
+}
+
+th{
+    background-color:rgba(161, 168, 177, 0.4);
+}
+
+#active {
+    background-color: green;
+    font-weight: bold;
+    color: black;
+    padding: 7px;
+}
+
+#deactive {
+    background-color: red;
+    font-weight: bold;
+    color: black;
+    padding: 7px;
+}
+
+#edit{
+    background-color: yellow;
+    font-weight: bold;
+    color: black;
+    padding: 7px;
+}
+
+a{
+    text-decoration: none;
+}
+
+
+
+
+

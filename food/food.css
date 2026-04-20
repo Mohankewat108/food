@@ -1,0 +1,66 @@
+body{
+    background-color: rgb(55, 52, 52);
+    color: azure;
+    font-family: Arial;
+}
+
+
+#heading-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    padding: 10px;
+}
+
+/* Box style */
+#heading {
+    background: rgb(65, 62, 62);
+    padding: 10px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.2s;
+    cursor: pointer;
+}
+
+/* Image */
+#heading img {
+    width: 100px;
+    height: auto;
+    margin-bottom: 8px;
+}
+
+
+
+#item-heading{
+    display: grid;
+    grid-template-columns: 5fr 1fr;
+    
+}
+
+#item-image{
+  
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;   
+}
+   
+#name-cart{
+    display: grid;
+    grid-template-columns: 5fr 1fr;
+}
+
+
+
+
+#delivery-detail{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;     
+}
+
+#item-image-list{
+    background-color: rgb(251, 197, 197, 0.4);
+    margin: 20px;
+    padding: 20px;
+    align-items: center;
+}
+
